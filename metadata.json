@@ -1,0 +1,8 @@
+{
+  "name": "Remix HABBOX 3D",
+  "description": "Multiplayer 3D social plaza and avatar world with male and female avatar customization, clothes, jackets, hairstyles, live chat, and custom rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
